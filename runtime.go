@@ -148,7 +148,7 @@ func registration() any {
 		Capabilities  map[string]bool    `json:"capabilities"`
 	}{
 		pluginabi.SchemaVersion,
-		pluginapi.Metadata{Name: pluginID, Version: pluginVersion, Author: "Shreyash (webdevcaptain), j-gaertig", GitHubRepository: "https://github.com/j-gaertig/quota-reset-router", ConfigFields: []pluginapi.ConfigField{
+		pluginapi.Metadata{Name: pluginID, Version: pluginVersion, Author: "Shreyash (webdevcaptain), jndotg", GitHubRepository: "https://github.com/jndotg/quota-reset-router", ConfigFields: []pluginapi.ConfigField{
 			{Name: "mode", Type: pluginapi.ConfigFieldTypeEnum, EnumValues: []string{"shadow", "active"}, Description: "Shadow previews Codex routing. Active selects the earliest weekly or monthly reset."},
 			{Name: "poll_interval", Type: pluginapi.ConfigFieldTypeString, Description: "Quota refresh interval, 1m to 1h. Default 5m."},
 			{Name: "max_age", Type: pluginapi.ConfigFieldTypeString, Description: "Maximum quota cache age. Default 10m."},

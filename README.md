@@ -11,10 +11,10 @@ Requires CLIProxyAPI v8 with plugin schema 13. Tested with v8.1.23.
 2. Add this registry URL:
 
    ```text
-   https://raw.githubusercontent.com/j-gaertig/quota-reset-router/main/registry.json
+   https://raw.githubusercontent.com/jndotg/quota-reset-router/main/registry.json
    ```
 
-3. Install and enable **Quota Reset Router (j-gaertig)**.
+3. Install and enable **Quota Reset Router (jndotg)**.
 
 ## Enable routing
 

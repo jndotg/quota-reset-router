@@ -1,4 +1,4 @@
-module github.com/j-gaertig/quota-reset-router
+module github.com/jndotg/quota-reset-router
 
 go 1.26.10
 

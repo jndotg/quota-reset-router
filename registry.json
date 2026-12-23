@@ -3,12 +3,12 @@
   "plugins": [
     {
       "id": "quota-reset-router-jg",
-      "name": "Quota Reset Router (j-gaertig)",
+      "name": "Quota Reset Router (jndotg)",
       "description": "Routes Codex requests to the eligible account whose weekly or monthly quota resets first. Requires CLIProxyAPI v8 with plugin schema 13.",
-      "author": "j-gaertig",
+      "author": "jndotg",
       "version": "0.3.1",
-      "repository": "https://github.com/j-gaertig/quota-reset-router",
-      "homepage": "https://github.com/j-gaertig/quota-reset-router#readme",
+      "repository": "https://github.com/jndotg/quota-reset-router",
+      "homepage": "https://github.com/jndotg/quota-reset-router#readme",
       "license": "MIT",
       "tags": ["Scheduler", "Quota", "Codex"],
       "install": {"type": "github-release"},
